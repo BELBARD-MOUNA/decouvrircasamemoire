@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Découvrir Casamemoire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Inter,sans-serif;background:#FFFFFF;color:#000000;line-height:1.6}h1,h2,h3{font-family:'Cormorant Garamond',serif}.hero{min-height:88vh;background:linear-gradient(rgba(25,50,87,.72),rgba(0,0,0,.68)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80') center/cover fixed;display:flex;align-items:center}.wrap{max-width:1180px;margin:auto;padding:0 24px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.eyebrow{letter-spacing:3px;color:#F1562A;text-transform:uppercase;font-size:12px}.hero h1{font-size:72px;color:#fff;line-height:.95;margin:16px 0}.hero p{color:#eee;font-size:18px;max-width:620px}.glass{background:rgba(255,255,255,.08);backdrop-filter:blur(10px);padding:28px;border:1px solid rgba(255,255,255,.14);border-radius:24px;color:#fff}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.stat{background:#fff;padding:20px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.06)}.num{font-size:36px;font-weight:700;color:#193257}.section{padding:90px 0}.section.deco{position:relative;overflow:hidden}.section.deco:before{content:'';position:absolute;right:-90px;top:30px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(241,86,42,.22),transparent 60%)}.section.deco:after{content:'';position:absolute;left:-80px;bottom:20px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle at 70% 30%,rgba(25,50,87,.12),transparent 60%)}.title{font-size:48px;color:#193257;margin-bottom:12px}.muted{color:#666;max-width:780px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:34px}.card{background:#fff;padding:24px;border-radius:22px;box-shadow:0 15px 35px rgba(0,0,0,.06);transition:.3s;display:flex;gap:14px;align-items:flex-start}.card:hover{transform:translateY(-6px)}.card .icon{width:38px;height:38px;flex:0 0 38px;border-radius:12px;display:grid;place-items:center;background:rgba(241,86,42,.12);color:#F1562A;font-size:18px}.card .text{display:block}.card .meta{display:block;color:#6b6b6b;font-size:13px;margin-top:6px}.card.num-card .icon{background:rgba(25,50,87,.1);color:#193257;font-weight:700;font-size:13px;letter-spacing:.5px}.actions-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:30px}.action-item{position:relative;background:linear-gradient(140deg,#fff 0%,#f8f9fc 100%);border:1px solid rgba(25,50,87,.08);border-radius:20px;padding:18px 20px 20px 20px;box-shadow:0 12px 30px rgba(0,0,0,.05);transition:.35s}.action-item:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(25,50,87,.12);border-color:rgba(241,86,42,.35)}.action-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(241,86,42,.12);color:#F1562A;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}.action-title{margin-top:12px;font-size:18px;color:#193257;font-weight:700}.action-text{margin-top:8px;color:#5f5f5f;font-size:14px;line-height:1.6}.action-item:before{content:'';position:absolute;right:16px;top:16px;width:46px;height:46px;border-radius:12px;background:rgba(25,50,87,.08)}.action-item[data-icon='sun'] .action-tag:before{content:'☀️'}
+.action-item[data-icon='moon'] .action-tag:before{content:'🌙'}
+.action-item[data-icon='edu'] .action-tag:before{content:'🎓'}
+.action-item[data-icon='unesco'] .action-tag:before{content:'🏛️'}
+.action-item[data-icon='map'] .action-tag:before{content:'🗺️'}
+.action-item[data-icon='digital'] .action-tag:before{content:'💻'}
+.action-item[data-icon='talk'] .action-tag:before{content:'🎤'}
+.action-item[data-icon='doc'] .action-tag:before{content:'📘'}
+.action-item[data-icon='reuse'] .action-tag:before{content:'🏭'}
+.timeline{margin-top:35px;position:relative;padding-left:28px}.timeline:before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;background:#193257}.row{position:relative;margin-bottom:24px;background:#fff;padding:18px 22px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,.05)}.row:before{content:'';position:absolute;left:-25px;top:24px;width:12px;height:12px;border-radius:50%;background:#F1562A}.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}.quote{background:#193257;color:#fff;padding:42px;border-radius:28px;font-size:28px;font-family:'Cormorant Garamond',serif}.footer{padding:40px;text-align:center;color:#193257}@media(max-width:900px){.hero-grid,.split{grid-template-columns:1fr}.hero h1{font-size:52px}.title{font-size:38px}}
+html{scroll-behavior:smooth}.hero:after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(241,86,42,.18),transparent 30%),radial-gradient(circle at 80% 70%,rgba(255,255,255,.08),transparent 28%)}.hero{position:relative;overflow:hidden}.hero-grid,.section .wrap{position:relative;z-index:2}.glass{box-shadow:0 20px 60px rgba(0,0,0,.18)}.stat{transition:.35s}.stat:hover{transform:translateY(-6px) scale(1.02)}.card{border:1px solid rgba(25,50,87,.08)}.card:hover{box-shadow:0 22px 50px rgba(25,50,87,.14);border-color:rgba(241,86,42,.28)}.title:after{content:'';display:block;width:72px;height:4px;background:#F1562A;border-radius:10px;margin-top:10px}.timeline:before{width:3px}.row{transition:.3s}.row:hover{transform:translateX(6px)}.quote{position:relative;overflow:hidden;box-shadow:0 25px 55px rgba(25,50,87,.18)}.quote:before{content:'“';position:absolute;left:18px;top:-8px;font-size:90px;opacity:.15}.footer{border-top:1px solid rgba(25,50,87,.08)}.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(25,50,87,.08)}.nav-inner{max-width:1180px;margin:auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}.brand{font-weight:700;color:#193257;letter-spacing:.5px}.menu a{text-decoration:none;color:#193257;margin-left:18px;font-size:14px}.cta{display:inline-block;background:#F1562A;color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:22px}.pattern{background-image:linear-gradient(45deg,rgba(25,50,87,.02) 25%,transparent 25%),linear-gradient(-45deg,rgba(25,50,87,.02) 25%,transparent 25%);background-size:24px 24px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:34px}.photo{height:240px;border-radius:24px;overflow:hidden;position:relative;box-shadow:0 20px 45px rgba(0,0,0,.12)}.photo img{width:100%;height:100%;object-fit:cover;transition:.5s}.photo:hover img{transform:scale(1.08)}.photo span{position:absolute;left:16px;bottom:14px;background:rgba(25,50,87,.85);color:#fff;padding:8px 12px;border-radius:999px;font-size:13px}.cta2{display:inline-block;margin-top:28px;border:1px solid #193257;color:#193257;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700} </style>
+<style>
+#organisation .icon{display:none}
+#organisation .card{gap:0}
+.action-tag:before{content:'' !important}
+</style>
+</head>
+<body>
+<nav class='nav'><div class='nav-inner'><div class='brand'>CASAMEMOIRE</div><div class='menu'><a href='#missions'>Missions</a><a href='#histoire'>Histoire</a><a href='#impact'>Impact</a></div></div></nav>
+<section class='hero'>
+<div class='wrap hero-grid'>
+<div>
+<div class='eyebrow'>Association du patrimoine de Casablanca</div>
+<h1>Découvrir<br>Casamemoire</h1>
+<p>Fondée en 1995, Casamemoire œuvre à la sauvegarde, la transmission et la valorisation du patrimoine architectural du XXe siècle à Casablanca et au Maroc.</p><a class='cta' href='#missions'>Explorer notre mission</a>
+</div>
+<div class='glass'>
+<h3 style='margin-bottom:16px'>Patrimoine Vivant</h3>
+<p style='color:#f5f5f5;line-height:1.8'>Une mobilisation citoyenne continue pour protéger les façades emblématiques, transmettre l’histoire urbaine et révéler la richesse architecturale de Casablanca.</p>
+<div style='margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);display:grid;gap:10px'>
+<div>• Journées du Patrimoine</div>
+<div>• Médiation culturelle</div>
+<div>• Candidature UNESCO</div>
+<div>• Inventaire architectural</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class='section pattern' id='missions'>
+<div class='wrap'>
+<h2 class='title'>Nos Missions</h2>
+<p class='muted'>Sensibiliser le public, protéger les bâtiments emblématiques, promouvoir la restauration et renforcer le lien entre les citoyens et leur mémoire urbaine.</p>
+<div class='cards'>
+<div class='card'> Préserver l'architecture moderne</div>
+<div class='card'> Former des guides médiateurs</div>
+<div class='card'> Valoriser Casablanca culturellement</div>
+<div class='card'> Produire recherches et publications</div>
+</div>
+</div>
+</section>
+<section class='section' style='background:#fff' id='histoire'>
+<div class='wrap split'>
+<div>
+<h2 class='title'>Notre Histoire</h2>
+<div class='timeline'>
+<div class='row'><strong>1995</strong> — Création de Casamemoire suite à la démolition de la Villa Mokri.</div>
+<div class='row'><strong>2013</strong> — Casablanca inscrite sur la liste indicative UNESCO.</div>
+<div class='row'><strong>2015</strong> — Statut consultatif auprès de l'UNESCO.</div>
+<div class='row'><strong>2026</strong> — Nouvel élan pour les Journées du Patrimoine.</div>
+</div>
+</div>
+<div>
+<h2 class='title'>Présidence</h2>
+<div class='cards' style='grid-template-columns:1fr'>
+<div class='card'>2024 - Présent : Karim Rouissi</div>
+<div class='card'>2019 - 2023 : Rabéa Ridaoui</div>
+<div class='card'>2012 - 2018 : Rachid Andaloussi</div>
+<div class='card'>2007 - 2012 : Abderrahim Kassou</div>
+<div class='card'>2003 - 2007 : Mustapha Chakib</div>
+<div class='card'>1998 - 2003 : Rachid Andaloussi</div>
+<div class='card'>1995 - 1998 : Amina Alaoui</div>
+</div>
+</div>
+</div>
+</section>
+<section class='section deco' id='organisation'>
+<div class='wrap'>
+<h2 class='title'>Organisation</h2>
+<p class='muted'>Casamemoire est une association marocaine à but non lucratif, créée en 1995, engagée dans la sauvegarde du patrimoine architectural du XXe siècle au Maroc.</p>
+<div class='split' style='margin-top:30px'>
+<div>
+<h3 style='margin-bottom:14px'>Bureau</h3>
+<div class='cards' style='grid-template-columns:1fr'>
+<div class='card'><span class='icon'>👤</span><span class='text'>Vice-Président : Yacine Benzriouil</span></div>
+<div class='card'><span class='icon'>💼</span><span class='text'>Trésorier : Abbas Msefer</span></div>
+<div class='card'><span class='icon'>💼</span><span class='text'>Trésorier adjoint : Hamza Diouri</span></div>
+<div class='card'><span class='icon'>📝</span><span class='text'>Secrétaire générale : Mahja Nait Barka</span></div>
+<div class='card'><span class='icon'>📝</span><span class='text'>Secrétaire générale adjointe : Leïla Akhmisse</span></div>
+<div class='card'><span class='icon'>⭐</span><span class='text'>Assesseurs : Clémentine Benslimane, Rabéa Ridaoui, Aymen Bellab</span></div>
+</div>
+</div>
+<div>
+<h3 style='margin-bottom:14px'>Équipe opérationnelle</h3>
+<div class='cards' style='grid-template-columns:1fr'>
+<div class='card'><span class='icon'>⚙️</span><span class='text'>Sara Boudaoud</span></div>
+<div class='card'><span class='icon'>⚙️</span><span class='text'>Youssef Naairi</span></div>
+<div class='card'><span class='icon'>⚙️</span><span class='text'>Nada Amara</span></div>
+<div class='card'><span class='icon'>⚙️</span><span class='text'>Anas Mahdad</span></div>
+<div class='card'><span class='icon'>⚙️</span><span class='text'>Mouna Belbard</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class='section pattern deco' id='objectifs'>
+<div class='wrap'>
+<h2 class='title'>Objectifs</h2>
+<div class='cards'>
+<div class='card num-card'><span class='icon'>01</span><span class='text'>Sensibiliser le public et les acteurs sociaux et politiques au patrimoine du XXe siècle.</span></div>
+<div class='card num-card'><span class='icon'>02</span><span class='text'>Valoriser les actions de restauration et de réhabilitation.</span></div>
+<div class='card num-card'><span class='icon'>03</span><span class='text'>Participer à des recherches avec des laboratoires nationaux et internationaux.</span></div>
+<div class='card num-card'><span class='icon'>04</span><span class='text'>Promouvoir la mémoire collective et le tourisme culturel.</span></div>
+</div>
+</div>
+</section>
+<section class='section deco' id='actions'>
+<div class='wrap'>
+<h2 class='title'>Actions</h2>
+<p class='muted'>Casamemoire propose une (re)découverte de l’architecture et de l’urbanisme du XXe siècle via des visites, la Journée du Patrimoine, le conseil et des supports de diffusion.</p>
+<div class='actions-grid'>
+<div class='action-item' data-icon='sun'>
+	<span class='action-tag'>Patrimoine</span>
+<div class='action-title'>Journees du patrimoine de Casablanca</div>
+<div class='action-text'>Visites et mise en valeur des lieux emblematique de la ville.</div>
+</div>
+<div class='action-item' data-icon='moon'>
+	<span class='action-tag'>Patrimoine</span>
+<div class='action-title'>Nocturnes du patrimoine</div>
+<div class='action-text'>Parcours et animations pour decouvrir la ville autrement.</div>
+</div>
+<div class='action-item' data-icon='edu'>
+	<span class='action-tag'>Formation</span>
+<div class='action-title'>Guides mediateurs benevoles</div>
+<div class='action-text'>Formation de nouveaux passeurs de memoire urbaine.</div>
+</div>
+<div class='action-item' data-icon='unesco'>
+	<span class='action-tag'>UNESCO</span>
+<div class='action-title'>Candidature de Casablanca</div>
+<div class='action-text'>Inscription 2013, statut ONG 2015, depot officiel 2016.</div>
+</div>
+<div class='action-item' data-icon='map'>
+	<span class='action-tag'>Inventaire</span>
+<div class='action-title'>Patrimoine architectural</div>
+<div class='action-text'>600 dossiers deposees en 2020 pour proteger et valoriser.</div>
+</div>
+<div class='action-item' data-icon='digital'>
+	<span class='action-tag'>Numerique</span>
+<div class='action-title'>Universite numerique</div>
+<div class='action-text'>Ressources en ligne, archives et contenus pedagogiques.</div>
+</div>
+<div class='action-item' data-icon='talk'>
+	<span class='action-tag'>Evenements</span>
+<div class='action-title'>Colloques et conferences</div>
+<div class='action-text'>Debats, rencontres et partage d'expertise.</div>
+</div>
+<div class='action-item' data-icon='doc'>
+	<span class='action-tag'>Publications</span>
+<div class='action-title'>Documents de diffusion</div>
+<div class='action-text'>Cartes-guides et supports de mediation culturelle.</div>
+</div>
+<div class='action-item' data-icon='reuse'>
+	<span class='action-tag'>Ville</span>
+<div class='action-title'>Reconversion des abattoirs</div>
+<div class='action-text'>Transformation en fabrique culturelle de Casablanca.</div>
+</div>
+</div>
+</div>
+</section>
+<section class='section'>
+<div class='wrap'>
+<div class='quote'>Préserver la mémoire d'une ville, c'est protéger son identité et transmettre son avenir.</div>
+</div>
+</section>
+<section class='section pattern'>
+<div class='wrap'>
+<h2 class='title'>Casablanca à Redécouvrir</h2>
+<p class='muted'>Un patrimoine vivant entre modernité, art déco et mémoire collective. Cette ville raconte son histoire à travers ses façades, ses places et ses monuments.</p>
+<div class='gallery'>
+<div class='photo'><img src='https://i.pinimg.com/1200x/9c/89/f4/9c89f432da8be38041cc67454b4d6af0.jpg'><span>Centre-ville historique</span></div>
+<div class='photo'><img src='https://i.pinimg.com/1200x/73/99/d3/7399d3024bb63152481361470acc294f.jpg'><span>Architecture & détails</span></div>
+<div class='photo'><img src='https://i.pinimg.com/1200x/81/a7/fc/81a7fcaec040b115ba1e6f72de14696e.jpg'><span>Mémoire urbaine</span></div>
+</div>
+<a class='cta2' href='#'>Explorer les actions Casamemoire</a>
+</div>
+</section>
+<div class='footer'>Inspiré de l'univers visuel et institutionnel de Casamemoire.org</div>
+</body>
+</html>
